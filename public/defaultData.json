@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "Samsung-1-1780691543633-242",
+    "name": "Samsung Samsung Model 1 Speaker",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 1"
+    ],
+    "partType": "Speaker",
+    "price": 21560,
+    "priceUSD": 77,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Tweezers",
+      "Spudger",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 1",
+      "Samsung Model 1"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-2-1780691543633-198",
+    "name": "Samsung Samsung Model 2 Screen",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 2"
+    ],
+    "partType": "Screen",
+    "price": 12040,
+    "priceUSD": 43,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Heat Gun",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 2",
+      "Samsung Model 1"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-3-1780691543633-419",
+    "name": "Samsung Samsung Model 3 Microphone",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 3"
+    ],
+    "partType": "Microphone",
+    "price": 20440,
+    "priceUSD": 73,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Suction Cup",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 3",
+      "Samsung Model 2"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-4-1780691543633-249",
+    "name": "Samsung Samsung Model 4 Charging Port",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 4"
+    ],
+    "partType": "Charging Port",
+    "price": 9800,
+    "priceUSD": 35,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Spudger",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 4",
+      "Samsung Model 3"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-5-1780691543633-93",
+    "name": "Samsung Samsung Model 5 Speaker",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 5"
+    ],
+    "partType": "Speaker",
+    "price": 24360,
+    "priceUSD": 87,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 5",
+      "Samsung Model 4"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-6-1780691543633-74",
+    "name": "Samsung Samsung Model 6 Battery",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 6"
+    ],
+    "partType": "Battery",
+    "price": 22960,
+    "priceUSD": 82,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Phillips PH0",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 6",
+      "Samsung Model 5"
+    ],
+    "createdAt": 1780691543633
+  },
+  {
+    "id": "Samsung-7-1780691543633-928",
+    "name": "Samsung Samsung Model 7 Charging Port",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 7"
+    ],
+    "partType": "Charging Port",
+    "price": 23800,
+    "priceUSD": 85,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Phillips PH00",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 7",
+      "Samsung Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Samsung-8-1780691543634-970",
+    "name": "Samsung Samsung Model 8 Camera",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 8"
+    ],
+    "partType": "Camera",
+    "price": 22680,
+    "priceUSD": 81,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 8",
+      "Samsung Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Samsung-9-1780691543634-340",
+    "name": "Samsung Samsung Model 9 Screen",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 9"
+    ],
+    "partType": "Screen",
+    "price": 27440,
+    "priceUSD": 98,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Pentalobe P2",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 9",
+      "Samsung Model 8"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Samsung-10-1780691543634-147",
+    "name": "Samsung Samsung Model 10 Speaker",
+    "brand": "Samsung",
+    "models": [
+      "Samsung Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 19600,
+    "priceUSD": 70,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Y000 Screwdriver",
+      "Suction Cup",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Samsung Model 10",
+      "Samsung Model 9"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-1-1780691543634-324",
+    "name": "iPhone iPhone Model 1 Charging Port",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 1"
+    ],
+    "partType": "Charging Port",
+    "price": 10920,
+    "priceUSD": 39,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Plastic Pry Tool",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 1",
+      "iPhone Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-2-1780691543634-450",
+    "name": "iPhone iPhone Model 2 Battery",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 2"
+    ],
+    "partType": "Battery",
+    "price": 15680,
+    "priceUSD": 56,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Pentalobe P2",
+      "Suction Cup",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 2",
+      "iPhone Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-3-1780691543634-392",
+    "name": "iPhone iPhone Model 3 Screen",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 3"
+    ],
+    "partType": "Screen",
+    "price": 15120,
+    "priceUSD": 54,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "T5 Screwdriver",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 3",
+      "iPhone Model 2"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-4-1780691543634-193",
+    "name": "iPhone iPhone Model 4 Charging Port",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 4"
+    ],
+    "partType": "Charging Port",
+    "price": 17360,
+    "priceUSD": 62,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Pentalobe P2",
+      "Spudger",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 4",
+      "iPhone Model 3"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-5-1780691543634-692",
+    "name": "iPhone iPhone Model 5 Microphone",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 5"
+    ],
+    "partType": "Microphone",
+    "price": 22680,
+    "priceUSD": 81,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH00",
+      "Phillips PH0",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 5",
+      "iPhone Model 4"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-6-1780691543634-557",
+    "name": "iPhone iPhone Model 6 Speaker",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 6"
+    ],
+    "partType": "Speaker",
+    "price": 20720,
+    "priceUSD": 74,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Pentalobe P2",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 6",
+      "iPhone Model 5"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-7-1780691543634-116",
+    "name": "iPhone iPhone Model 7 Charging Port",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 7"
+    ],
+    "partType": "Charging Port",
+    "price": 11200,
+    "priceUSD": 40,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "Plastic Pry Tool",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 7",
+      "iPhone Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-8-1780691543634-463",
+    "name": "iPhone iPhone Model 8 Charging Port",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 8"
+    ],
+    "partType": "Charging Port",
+    "price": 17080,
+    "priceUSD": 61,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Phillips PH00",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 8",
+      "iPhone Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-9-1780691543634-43",
+    "name": "iPhone iPhone Model 9 Charging Port",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 9"
+    ],
+    "partType": "Charging Port",
+    "price": 14280,
+    "priceUSD": 51,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Hot Air Station",
+      "Heat Gun",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 9",
+      "iPhone Model 8"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "iPhone-10-1780691543634-62",
+    "name": "iPhone iPhone Model 10 Battery",
+    "brand": "iPhone",
+    "models": [
+      "iPhone Model 10"
+    ],
+    "partType": "Battery",
+    "price": 16800,
+    "priceUSD": 60,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Pentalobe P2",
+      "Phillips PH0",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "iPhone Model 10",
+      "iPhone Model 9"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-1-1780691543634-243",
+    "name": "Tecno Tecno Model 1 Screen",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 1"
+    ],
+    "partType": "Screen",
+    "price": 19040,
+    "priceUSD": 68,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Plastic Pry Tool",
+      "Tweezers",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 1",
+      "Tecno Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-2-1780691543634-448",
+    "name": "Tecno Tecno Model 2 Speaker",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 2"
+    ],
+    "partType": "Speaker",
+    "price": 19040,
+    "priceUSD": 68,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 2",
+      "Tecno Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-3-1780691543634-453",
+    "name": "Tecno Tecno Model 3 Charging Port",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 3"
+    ],
+    "partType": "Charging Port",
+    "price": 10080,
+    "priceUSD": 36,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Plastic Pry Tool",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 3",
+      "Tecno Model 2"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-4-1780691543634-745",
+    "name": "Tecno Tecno Model 4 Charging Port",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 4"
+    ],
+    "partType": "Charging Port",
+    "price": 27440,
+    "priceUSD": 98,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Pentalobe P2",
+      "Heat Gun",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 4",
+      "Tecno Model 3"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-5-1780691543634-150",
+    "name": "Tecno Tecno Model 5 Charging Port",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 5"
+    ],
+    "partType": "Charging Port",
+    "price": 25760,
+    "priceUSD": 92,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Hot Air Station",
+      "Suction Cup",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 5",
+      "Tecno Model 4"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-6-1780691543634-102",
+    "name": "Tecno Tecno Model 6 Battery",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 6"
+    ],
+    "partType": "Battery",
+    "price": 10360,
+    "priceUSD": 37,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Y000 Screwdriver",
+      "Plastic Pry Tool",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 6",
+      "Tecno Model 5"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-7-1780691543634-953",
+    "name": "Tecno Tecno Model 7 Screen",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 7"
+    ],
+    "partType": "Screen",
+    "price": 26880,
+    "priceUSD": 96,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Suction Cup",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 7",
+      "Tecno Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-8-1780691543634-367",
+    "name": "Tecno Tecno Model 8 Screen",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 8"
+    ],
+    "partType": "Screen",
+    "price": 20160,
+    "priceUSD": 72,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Pentalobe P2",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 8",
+      "Tecno Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-9-1780691543634-642",
+    "name": "Tecno Tecno Model 9 Screen",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 9"
+    ],
+    "partType": "Screen",
+    "price": 15120,
+    "priceUSD": 54,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH0",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 9",
+      "Tecno Model 8"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Tecno-10-1780691543634-159",
+    "name": "Tecno Tecno Model 10 Speaker",
+    "brand": "Tecno",
+    "models": [
+      "Tecno Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 6440,
+    "priceUSD": 23,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Plastic Pry Tool",
+      "Suction Cup",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Tecno Model 10",
+      "Tecno Model 9"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-1-1780691543634-199",
+    "name": "Realme Realme Model 1 Battery",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 1"
+    ],
+    "partType": "Battery",
+    "price": 10640,
+    "priceUSD": 38,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH0",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 1",
+      "Realme Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-2-1780691543634-687",
+    "name": "Realme Realme Model 2 Screen",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 2"
+    ],
+    "partType": "Screen",
+    "price": 8400,
+    "priceUSD": 30,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH00",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 2",
+      "Realme Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-3-1780691543634-768",
+    "name": "Realme Realme Model 3 Microphone",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 3"
+    ],
+    "partType": "Microphone",
+    "price": 6720,
+    "priceUSD": 24,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 3",
+      "Realme Model 2"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-4-1780691543634-827",
+    "name": "Realme Realme Model 4 Microphone",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 4"
+    ],
+    "partType": "Microphone",
+    "price": 20160,
+    "priceUSD": 72,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "Phillips PH0",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 4",
+      "Realme Model 3"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-5-1780691543634-934",
+    "name": "Realme Realme Model 5 Screen",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 5"
+    ],
+    "partType": "Screen",
+    "price": 13440,
+    "priceUSD": 48,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 5",
+      "Realme Model 4"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-6-1780691543634-485",
+    "name": "Realme Realme Model 6 Speaker",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 6"
+    ],
+    "partType": "Speaker",
+    "price": 23240,
+    "priceUSD": 83,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "T5 Screwdriver",
+      "Pentalobe P2",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 6",
+      "Realme Model 5"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-7-1780691543634-597",
+    "name": "Realme Realme Model 7 Microphone",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 7"
+    ],
+    "partType": "Microphone",
+    "price": 17080,
+    "priceUSD": 61,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "Phillips PH0",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 7",
+      "Realme Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-8-1780691543634-231",
+    "name": "Realme Realme Model 8 Screen",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 8"
+    ],
+    "partType": "Screen",
+    "price": 13160,
+    "priceUSD": 47,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Pentalobe P2",
+      "Hot Air Station",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 8",
+      "Realme Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-9-1780691543634-242",
+    "name": "Realme Realme Model 9 Microphone",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 9"
+    ],
+    "partType": "Microphone",
+    "price": 12600,
+    "priceUSD": 45,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "Y000 Screwdriver",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 9",
+      "Realme Model 8"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Realme-10-1780691543634-880",
+    "name": "Realme Realme Model 10 Speaker",
+    "brand": "Realme",
+    "models": [
+      "Realme Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 27160,
+    "priceUSD": 97,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "T5 Screwdriver",
+      "Suction Cup",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Realme Model 10",
+      "Realme Model 9"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-1-1780691543634-915",
+    "name": "Redmi Redmi Model 1 Screen",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 1"
+    ],
+    "partType": "Screen",
+    "price": 8400,
+    "priceUSD": 30,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Pentalobe P2",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 1",
+      "Redmi Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-2-1780691543634-115",
+    "name": "Redmi Redmi Model 2 Charging Port",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 2"
+    ],
+    "partType": "Charging Port",
+    "price": 20440,
+    "priceUSD": 73,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Phillips PH00",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 2",
+      "Redmi Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-3-1780691543634-469",
+    "name": "Redmi Redmi Model 3 Camera",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 3"
+    ],
+    "partType": "Camera",
+    "price": 25200,
+    "priceUSD": 90,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "Phillips PH0",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 3",
+      "Redmi Model 2"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-4-1780691543634-382",
+    "name": "Redmi Redmi Model 4 Battery",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 4"
+    ],
+    "partType": "Battery",
+    "price": 11480,
+    "priceUSD": 41,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Plastic Pry Tool",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 4",
+      "Redmi Model 3"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-5-1780691543634-148",
+    "name": "Redmi Redmi Model 5 Charging Port",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 5"
+    ],
+    "partType": "Charging Port",
+    "price": 10920,
+    "priceUSD": 39,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Y000 Screwdriver",
+      "Suction Cup",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 5",
+      "Redmi Model 4"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-6-1780691543634-32",
+    "name": "Redmi Redmi Model 6 Charging Port",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 6"
+    ],
+    "partType": "Charging Port",
+    "price": 6160,
+    "priceUSD": 22,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Y000 Screwdriver",
+      "Phillips PH00",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 6",
+      "Redmi Model 5"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-7-1780691543634-630",
+    "name": "Redmi Redmi Model 7 Speaker",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 7"
+    ],
+    "partType": "Speaker",
+    "price": 14280,
+    "priceUSD": 51,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 7",
+      "Redmi Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-8-1780691543634-664",
+    "name": "Redmi Redmi Model 8 Charging Port",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 8"
+    ],
+    "partType": "Charging Port",
+    "price": 22680,
+    "priceUSD": 81,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH0",
+      "Tweezers",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 8",
+      "Redmi Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-9-1780691543634-15",
+    "name": "Redmi Redmi Model 9 Microphone",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 9"
+    ],
+    "partType": "Microphone",
+    "price": 14000,
+    "priceUSD": 50,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Pentalobe P2",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 9",
+      "Redmi Model 8"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Redmi-10-1780691543634-853",
+    "name": "Redmi Redmi Model 10 Battery",
+    "brand": "Redmi",
+    "models": [
+      "Redmi Model 10"
+    ],
+    "partType": "Battery",
+    "price": 17080,
+    "priceUSD": 61,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Y000 Screwdriver",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Redmi Model 10",
+      "Redmi Model 9"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-1-1780691543634-290",
+    "name": "Oppo Oppo Model 1 Microphone",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 1"
+    ],
+    "partType": "Microphone",
+    "price": 21560,
+    "priceUSD": 77,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH00",
+      "Suction Cup",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 1",
+      "Oppo Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-2-1780691543634-593",
+    "name": "Oppo Oppo Model 2 Screen",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 2"
+    ],
+    "partType": "Screen",
+    "price": 15680,
+    "priceUSD": 56,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "T5 Screwdriver",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 2",
+      "Oppo Model 1"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-3-1780691543634-686",
+    "name": "Oppo Oppo Model 3 Camera",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 3"
+    ],
+    "partType": "Camera",
+    "price": 12320,
+    "priceUSD": 44,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Heat Gun",
+      "Hot Air Station",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 3",
+      "Oppo Model 2"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-4-1780691543634-738",
+    "name": "Oppo Oppo Model 4 Charging Port",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 4"
+    ],
+    "partType": "Charging Port",
+    "price": 23520,
+    "priceUSD": 84,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 4",
+      "Oppo Model 3"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-5-1780691543634-146",
+    "name": "Oppo Oppo Model 5 Charging Port",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 5"
+    ],
+    "partType": "Charging Port",
+    "price": 12320,
+    "priceUSD": 44,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Hot Air Station",
+      "Tweezers",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 5",
+      "Oppo Model 4"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-6-1780691543634-156",
+    "name": "Oppo Oppo Model 6 Battery",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 6"
+    ],
+    "partType": "Battery",
+    "price": 8680,
+    "priceUSD": 31,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Tweezers",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 6",
+      "Oppo Model 5"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-7-1780691543634-341",
+    "name": "Oppo Oppo Model 7 Speaker",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 7"
+    ],
+    "partType": "Speaker",
+    "price": 19880,
+    "priceUSD": 71,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 7",
+      "Oppo Model 6"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-8-1780691543634-214",
+    "name": "Oppo Oppo Model 8 Screen",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 8"
+    ],
+    "partType": "Screen",
+    "price": 15960,
+    "priceUSD": 57,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 8",
+      "Oppo Model 7"
+    ],
+    "createdAt": 1780691543634
+  },
+  {
+    "id": "Oppo-9-1780691543635-94",
+    "name": "Oppo Oppo Model 9 Charging Port",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 9"
+    ],
+    "partType": "Charging Port",
+    "price": 7000,
+    "priceUSD": 25,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Phillips PH00",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 9",
+      "Oppo Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Oppo-10-1780691543635-581",
+    "name": "Oppo Oppo Model 10 Battery",
+    "brand": "Oppo",
+    "models": [
+      "Oppo Model 10"
+    ],
+    "partType": "Battery",
+    "price": 10920,
+    "priceUSD": 39,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Heat Gun",
+      "Phillips PH0",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Oppo Model 10",
+      "Oppo Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-1-1780691543635-437",
+    "name": "Vivo Vivo Model 1 Speaker",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 1"
+    ],
+    "partType": "Speaker",
+    "price": 18480,
+    "priceUSD": 66,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Heat Gun",
+      "Plastic Pry Tool",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 1",
+      "Vivo Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-2-1780691543635-997",
+    "name": "Vivo Vivo Model 2 Microphone",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 2"
+    ],
+    "partType": "Microphone",
+    "price": 24360,
+    "priceUSD": 87,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "T5 Screwdriver",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 2",
+      "Vivo Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-3-1780691543635-666",
+    "name": "Vivo Vivo Model 3 Charging Port",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 3"
+    ],
+    "partType": "Charging Port",
+    "price": 6440,
+    "priceUSD": 23,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Tweezers",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 3",
+      "Vivo Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-4-1780691543635-629",
+    "name": "Vivo Vivo Model 4 Camera",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 4"
+    ],
+    "partType": "Camera",
+    "price": 15400,
+    "priceUSD": 55,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH00",
+      "Hot Air Station",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 4",
+      "Vivo Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-5-1780691543635-437",
+    "name": "Vivo Vivo Model 5 Speaker",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 5"
+    ],
+    "partType": "Speaker",
+    "price": 16520,
+    "priceUSD": 59,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Phillips PH00",
+      "Plastic Pry Tool",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 5",
+      "Vivo Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-6-1780691543635-864",
+    "name": "Vivo Vivo Model 6 Screen",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 6"
+    ],
+    "partType": "Screen",
+    "price": 17080,
+    "priceUSD": 61,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "Phillips PH0",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 6",
+      "Vivo Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-7-1780691543635-935",
+    "name": "Vivo Vivo Model 7 Camera",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 7"
+    ],
+    "partType": "Camera",
+    "price": 20440,
+    "priceUSD": 73,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Plastic Pry Tool",
+      "Phillips PH0",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 7",
+      "Vivo Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-8-1780691543635-102",
+    "name": "Vivo Vivo Model 8 Battery",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 8"
+    ],
+    "partType": "Battery",
+    "price": 12880,
+    "priceUSD": 46,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Tweezers",
+      "Phillips PH00",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 8",
+      "Vivo Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-9-1780691543635-40",
+    "name": "Vivo Vivo Model 9 Microphone",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 9"
+    ],
+    "partType": "Microphone",
+    "price": 22400,
+    "priceUSD": 80,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "T5 Screwdriver",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 9",
+      "Vivo Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Vivo-10-1780691543635-264",
+    "name": "Vivo Vivo Model 10 Charging Port",
+    "brand": "Vivo",
+    "models": [
+      "Vivo Model 10"
+    ],
+    "partType": "Charging Port",
+    "price": 23800,
+    "priceUSD": 85,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "T5 Screwdriver",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Vivo Model 10",
+      "Vivo Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-1-1780691543635-940",
+    "name": "Infinix Infinix Model 1 Charging Port",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 1"
+    ],
+    "partType": "Charging Port",
+    "price": 24920,
+    "priceUSD": 89,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH0",
+      "Phillips PH00",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 1",
+      "Infinix Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-2-1780691543635-557",
+    "name": "Infinix Infinix Model 2 Battery",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 2"
+    ],
+    "partType": "Battery",
+    "price": 6720,
+    "priceUSD": 24,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Pentalobe P2",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 2",
+      "Infinix Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-3-1780691543635-213",
+    "name": "Infinix Infinix Model 3 Screen",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 3"
+    ],
+    "partType": "Screen",
+    "price": 24080,
+    "priceUSD": 86,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Tweezers",
+      "Pentalobe P2",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 3",
+      "Infinix Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-4-1780691543635-650",
+    "name": "Infinix Infinix Model 4 Camera",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 4"
+    ],
+    "partType": "Camera",
+    "price": 19880,
+    "priceUSD": 71,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Heat Gun",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 4",
+      "Infinix Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-5-1780691543635-199",
+    "name": "Infinix Infinix Model 5 Microphone",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 5"
+    ],
+    "partType": "Microphone",
+    "price": 7840,
+    "priceUSD": 28,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH0",
+      "Phillips PH00",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 5",
+      "Infinix Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-6-1780691543635-477",
+    "name": "Infinix Infinix Model 6 Screen",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 6"
+    ],
+    "partType": "Screen",
+    "price": 17640,
+    "priceUSD": 63,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Tweezers",
+      "Y000 Screwdriver",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 6",
+      "Infinix Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-7-1780691543635-888",
+    "name": "Infinix Infinix Model 7 Speaker",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 7"
+    ],
+    "partType": "Speaker",
+    "price": 26600,
+    "priceUSD": 95,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 7",
+      "Infinix Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-8-1780691543635-372",
+    "name": "Infinix Infinix Model 8 Screen",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 8"
+    ],
+    "partType": "Screen",
+    "price": 7840,
+    "priceUSD": 28,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Plastic Pry Tool",
+      "Phillips PH00",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 8",
+      "Infinix Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-9-1780691543635-672",
+    "name": "Infinix Infinix Model 9 Microphone",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 9"
+    ],
+    "partType": "Microphone",
+    "price": 21560,
+    "priceUSD": 77,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH00",
+      "Spudger",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 9",
+      "Infinix Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Infinix-10-1780691543635-274",
+    "name": "Infinix Infinix Model 10 Speaker",
+    "brand": "Infinix",
+    "models": [
+      "Infinix Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 14840,
+    "priceUSD": 53,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Spudger",
+      "Phillips PH00",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Infinix Model 10",
+      "Infinix Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-1-1780691543635-167",
+    "name": "OnePlus OnePlus Model 1 Battery",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 1"
+    ],
+    "partType": "Battery",
+    "price": 17360,
+    "priceUSD": 62,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Tweezers",
+      "T5 Screwdriver",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 1",
+      "OnePlus Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-2-1780691543635-934",
+    "name": "OnePlus OnePlus Model 2 Screen",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 2"
+    ],
+    "partType": "Screen",
+    "price": 7280,
+    "priceUSD": 26,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Suction Cup",
+      "Plastic Pry Tool",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 2",
+      "OnePlus Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-3-1780691543635-83",
+    "name": "OnePlus OnePlus Model 3 Screen",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 3"
+    ],
+    "partType": "Screen",
+    "price": 14280,
+    "priceUSD": 51,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Phillips PH00",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 3",
+      "OnePlus Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-4-1780691543635-182",
+    "name": "OnePlus OnePlus Model 4 Microphone",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 4"
+    ],
+    "partType": "Microphone",
+    "price": 26320,
+    "priceUSD": 94,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH0",
+      "Spudger",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 4",
+      "OnePlus Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-5-1780691543635-538",
+    "name": "OnePlus OnePlus Model 5 Microphone",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 5"
+    ],
+    "partType": "Microphone",
+    "price": 19600,
+    "priceUSD": 70,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Plastic Pry Tool",
+      "Phillips PH00",
+      "Heat Gun"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 5",
+      "OnePlus Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-6-1780691543635-829",
+    "name": "OnePlus OnePlus Model 6 Microphone",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 6"
+    ],
+    "partType": "Microphone",
+    "price": 7560,
+    "priceUSD": 27,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Spudger",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 6",
+      "OnePlus Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-7-1780691543635-145",
+    "name": "OnePlus OnePlus Model 7 Microphone",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 7"
+    ],
+    "partType": "Microphone",
+    "price": 9520,
+    "priceUSD": 34,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Y000 Screwdriver",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 7",
+      "OnePlus Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-8-1780691543635-561",
+    "name": "OnePlus OnePlus Model 8 Camera",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 8"
+    ],
+    "partType": "Camera",
+    "price": 21000,
+    "priceUSD": 75,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 8",
+      "OnePlus Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-9-1780691543635-664",
+    "name": "OnePlus OnePlus Model 9 Charging Port",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 9"
+    ],
+    "partType": "Charging Port",
+    "price": 13160,
+    "priceUSD": 47,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Plastic Pry Tool",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 9",
+      "OnePlus Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "OnePlus-10-1780691543635-4",
+    "name": "OnePlus OnePlus Model 10 Speaker",
+    "brand": "OnePlus",
+    "models": [
+      "OnePlus Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 7280,
+    "priceUSD": 26,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Heat Gun",
+      "Y000 Screwdriver",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "OnePlus Model 10",
+      "OnePlus Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-1-1780691543635-472",
+    "name": "Google Pixel Google Pixel Model 1 Speaker",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 1"
+    ],
+    "partType": "Speaker",
+    "price": 6160,
+    "priceUSD": 22,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Hot Air Station",
+      "Tweezers",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 1",
+      "Google Pixel Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-2-1780691543635-646",
+    "name": "Google Pixel Google Pixel Model 2 Microphone",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 2"
+    ],
+    "partType": "Microphone",
+    "price": 7840,
+    "priceUSD": 28,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Heat Gun",
+      "Phillips PH0",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 2",
+      "Google Pixel Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-3-1780691543635-597",
+    "name": "Google Pixel Google Pixel Model 3 Screen",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 3"
+    ],
+    "partType": "Screen",
+    "price": 14560,
+    "priceUSD": 52,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "T5 Screwdriver",
+      "Hot Air Station",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 3",
+      "Google Pixel Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-4-1780691543635-96",
+    "name": "Google Pixel Google Pixel Model 4 Battery",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 4"
+    ],
+    "partType": "Battery",
+    "price": 7280,
+    "priceUSD": 26,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Y000 Screwdriver",
+      "Suction Cup",
+      "Plastic Pry Tool"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 4",
+      "Google Pixel Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-5-1780691543635-96",
+    "name": "Google Pixel Google Pixel Model 5 Microphone",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 5"
+    ],
+    "partType": "Microphone",
+    "price": 9800,
+    "priceUSD": 35,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Y000 Screwdriver",
+      "T5 Screwdriver",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 5",
+      "Google Pixel Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-6-1780691543635-540",
+    "name": "Google Pixel Google Pixel Model 6 Speaker",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 6"
+    ],
+    "partType": "Speaker",
+    "price": 10640,
+    "priceUSD": 38,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 6",
+      "Google Pixel Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-7-1780691543635-542",
+    "name": "Google Pixel Google Pixel Model 7 Charging Port",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 7"
+    ],
+    "partType": "Charging Port",
+    "price": 7000,
+    "priceUSD": 25,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 7",
+      "Google Pixel Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-8-1780691543635-489",
+    "name": "Google Pixel Google Pixel Model 8 Screen",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 8"
+    ],
+    "partType": "Screen",
+    "price": 10920,
+    "priceUSD": 39,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "T5 Screwdriver",
+      "Tweezers",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 8",
+      "Google Pixel Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-9-1780691543635-84",
+    "name": "Google Pixel Google Pixel Model 9 Screen",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 9"
+    ],
+    "partType": "Screen",
+    "price": 17080,
+    "priceUSD": 61,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Suction Cup",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 9",
+      "Google Pixel Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "GooglePixel-10-1780691543635-942",
+    "name": "Google Pixel Google Pixel Model 10 Microphone",
+    "brand": "Google Pixel",
+    "models": [
+      "Google Pixel Model 10"
+    ],
+    "partType": "Microphone",
+    "price": 7000,
+    "priceUSD": 25,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "T5 Screwdriver",
+      "Y000 Screwdriver",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Google Pixel Model 10",
+      "Google Pixel Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-1-1780691543635-978",
+    "name": "Nokia Nokia Model 1 Battery",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 1"
+    ],
+    "partType": "Battery",
+    "price": 25480,
+    "priceUSD": 91,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Tweezers",
+      "T5 Screwdriver",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 1",
+      "Nokia Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-2-1780691543635-713",
+    "name": "Nokia Nokia Model 2 Camera",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 2"
+    ],
+    "partType": "Camera",
+    "price": 23240,
+    "priceUSD": 83,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Hot Air Station",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 2",
+      "Nokia Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-3-1780691543635-809",
+    "name": "Nokia Nokia Model 3 Screen",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 3"
+    ],
+    "partType": "Screen",
+    "price": 19040,
+    "priceUSD": 68,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Hot Air Station",
+      "Pentalobe P2"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 3",
+      "Nokia Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-4-1780691543635-730",
+    "name": "Nokia Nokia Model 4 Screen",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 4"
+    ],
+    "partType": "Screen",
+    "price": 25200,
+    "priceUSD": 90,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Pentalobe P2",
+      "Heat Gun",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 4",
+      "Nokia Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-5-1780691543635-571",
+    "name": "Nokia Nokia Model 5 Charging Port",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 5"
+    ],
+    "partType": "Charging Port",
+    "price": 17640,
+    "priceUSD": 63,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "T5 Screwdriver",
+      "Phillips PH00"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 5",
+      "Nokia Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-6-1780691543635-88",
+    "name": "Nokia Nokia Model 6 Battery",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 6"
+    ],
+    "partType": "Battery",
+    "price": 7000,
+    "priceUSD": 25,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Tweezers",
+      "Heat Gun",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 6",
+      "Nokia Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-7-1780691543635-813",
+    "name": "Nokia Nokia Model 7 Speaker",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 7"
+    ],
+    "partType": "Speaker",
+    "price": 7840,
+    "priceUSD": 28,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH00",
+      "Pentalobe P2",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 7",
+      "Nokia Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-8-1780691543635-882",
+    "name": "Nokia Nokia Model 8 Battery",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 8"
+    ],
+    "partType": "Battery",
+    "price": 26320,
+    "priceUSD": 94,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Y000 Screwdriver",
+      "Suction Cup",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 8",
+      "Nokia Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-9-1780691543635-968",
+    "name": "Nokia Nokia Model 9 Speaker",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 9"
+    ],
+    "partType": "Speaker",
+    "price": 19320,
+    "priceUSD": 69,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Spudger",
+      "Tweezers",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 9",
+      "Nokia Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Nokia-10-1780691543635-394",
+    "name": "Nokia Nokia Model 10 Screen",
+    "brand": "Nokia",
+    "models": [
+      "Nokia Model 10"
+    ],
+    "partType": "Screen",
+    "price": 24640,
+    "priceUSD": 88,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "T5 Screwdriver",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Nokia Model 10",
+      "Nokia Model 9"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-1-1780691543635-699",
+    "name": "Motorola Motorola Model 1 Battery",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 1"
+    ],
+    "partType": "Battery",
+    "price": 21280,
+    "priceUSD": 76,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Spudger",
+      "Phillips PH00",
+      "Suction Cup"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 1",
+      "Motorola Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-2-1780691543635-244",
+    "name": "Motorola Motorola Model 2 Screen",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 2"
+    ],
+    "partType": "Screen",
+    "price": 24080,
+    "priceUSD": 86,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Suction Cup",
+      "Phillips PH0",
+      "Spudger"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 2",
+      "Motorola Model 1"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-3-1780691543635-177",
+    "name": "Motorola Motorola Model 3 Camera",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 3"
+    ],
+    "partType": "Camera",
+    "price": 27720,
+    "priceUSD": 99,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Phillips PH00",
+      "Hot Air Station",
+      "Y000 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 3",
+      "Motorola Model 2"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-4-1780691543635-589",
+    "name": "Motorola Motorola Model 4 Camera",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 4"
+    ],
+    "partType": "Camera",
+    "price": 27720,
+    "priceUSD": 99,
+    "currency": "PKR",
+    "difficulty": "Easy",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 4",
+      "Motorola Model 3"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-5-1780691543635-616",
+    "name": "Motorola Motorola Model 5 Camera",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 5"
+    ],
+    "partType": "Camera",
+    "price": 13160,
+    "priceUSD": 47,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 5",
+      "Motorola Model 4"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-6-1780691543635-843",
+    "name": "Motorola Motorola Model 6 Screen",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 6"
+    ],
+    "partType": "Screen",
+    "price": 14560,
+    "priceUSD": 52,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Phillips PH00",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 6",
+      "Motorola Model 5"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-7-1780691543635-355",
+    "name": "Motorola Motorola Model 7 Camera",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 7"
+    ],
+    "partType": "Camera",
+    "price": 10640,
+    "priceUSD": 38,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Y000 Screwdriver",
+      "Tweezers",
+      "T5 Screwdriver"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 7",
+      "Motorola Model 6"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-8-1780691543635-727",
+    "name": "Motorola Motorola Model 8 Charging Port",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 8"
+    ],
+    "partType": "Charging Port",
+    "price": 15120,
+    "priceUSD": 54,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Spudger",
+      "Pentalobe P2",
+      "Hot Air Station"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 8",
+      "Motorola Model 7"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-9-1780691543635-611",
+    "name": "Motorola Motorola Model 9 Charging Port",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 9"
+    ],
+    "partType": "Charging Port",
+    "price": 26320,
+    "priceUSD": 94,
+    "currency": "PKR",
+    "difficulty": "Hard",
+    "tools": [
+      "Hot Air Station",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 9",
+      "Motorola Model 8"
+    ],
+    "createdAt": 1780691543635
+  },
+  {
+    "id": "Motorola-10-1780691543635-740",
+    "name": "Motorola Motorola Model 10 Speaker",
+    "brand": "Motorola",
+    "models": [
+      "Motorola Model 10"
+    ],
+    "partType": "Speaker",
+    "price": 22960,
+    "priceUSD": 82,
+    "currency": "PKR",
+    "difficulty": "Medium",
+    "tools": [
+      "Pentalobe P2",
+      "Phillips PH0"
+    ],
+    "notes": "Power off device before starting. Use ESD precautions. Work slowly around connectors.",
+    "warnings": "Wear eye protection. Disconnect battery when necessary.",
+    "compatibleWith": [
+      "Motorola Model 10",
+      "Motorola Model 9"
+    ],
+    "createdAt": 1780691543635
+  }
+]
